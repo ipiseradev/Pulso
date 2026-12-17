@@ -74,9 +74,9 @@ headers = { Authorization = "Bearer TU_TOKEN" }
 
 ## Apoyar el proyecto
 
-pulso es gratis y de código abierto. Si te ahorró un dolor de cabeza, podés invitarme un cafecito:
+pulso es gratis y de código abierto. Si te ahorró un dolor de cabeza, podés Aportar tu granito de arena dejo mi Alias (No Es para nada Obligatorio):
 
-☕ **TU_LINK_DE_CAFECITO_ACÁ** · o dejale una ⭐ al repo.
+☕ **Ncho2006 (A nombre de Ignacio Pisera)** · o dejale una ⭐ al repo que tambien me sirve mucho.
 
 ## Cómo grabar el GIF
 

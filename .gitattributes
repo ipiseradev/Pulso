@@ -1,0 +1,7 @@
+# Normalizar fin de línea a LF en el repo (en Windows se checkoutean como el SO prefiera).
+* text=auto eol=lf
+*.rs   text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.tape text eol=lf

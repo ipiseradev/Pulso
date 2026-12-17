@@ -129,8 +129,8 @@ fn about() {
     println!(
         "pulso {} — monitor de APIs en tu terminal\n\n\
          Es gratis y de código abierto. Si te ahorró un dolor de cabeza\n\
-         y querés aportar tu granito de arena:\n\n\
-         \x20 ☕ TU_LINK_DE_CAFECITO_ACÁ\n\
+         y querés aportar tu granito de arena (no es para nada obligatorio):\n\n\
+         \x20 ☕ Alias: Ncho2006 (a nombre de Ignacio Pisera)\n\
          \x20 ⭐ o dejale una estrella al repo: https://github.com/ipiseradev/Pulso\n\n\
          ¡Gracias! 🧉",
         env!("CARGO_PKG_VERSION")
